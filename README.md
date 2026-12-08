@@ -10,4 +10,4 @@ Practice parts and assemblies I modelled to build speed and accuracy before the 
 | `Speed Quiz` | Speed quiz practice |
 | `CSWP Practice Exam 1.SLDPRT`, `Practice Exam Sample 1.SLDPRT`, `CSWP6_Camera_Body-1` | Practice exam parts |
 
-Certificate and segment scores: [portfolio, certifications](https://runly-3366.github.io/#certifications)
+Certificate and segment scores: [portfolio, certifications](https://runlang-tao.github.io/certifications.html)
